@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Gobble Dash — a turkey escape game: outrun the farmer, dodge ovens and carving knives, and escape before Thanksgiving dinner.">
+<title>Gobble Dash — A Turkey's Great Escape</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #2b1a0e; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="960" height="540" aria-label="Gobble Dash: run the turkey right to escape the farm, dodge the farmer, ovens and carving knives"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<noscript><p style="color:#ffe9b8;font-family:sans-serif;padding:2em">Gobble Dash needs JavaScript to play.</p></noscript>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
